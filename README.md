@@ -1,1 +1,1 @@
-Test Java MCP server written with ChatGPT assistance
+# Test Java MCP server written with ChatGPT assistance
